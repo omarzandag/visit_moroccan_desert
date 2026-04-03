@@ -23,33 +23,34 @@
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--text-dark);
-  
   @media(min-width: 768px) { font-size: 1.8rem; }
-  
-  span {
-    color: var(--primary-color);
-  }
+  span { color: var(--primary-color); }
 }
 
-.mobile-toggle {
+.mobile-actions {
   display: flex;
   align-items: center;
-  background: none;
-  border: none;
-  color: var(--text-dark);
-  cursor: pointer;
-  padding: 8px;
-  z-index: 1001; /* Above mobile menu */
-  
+  gap: 12px;
   @media(min-width: 768px) {
     display: none;
   }
 }
 
+.mobile-toggle {
+  display: flex;
+  background: none;
+  border: none;
+  color: var(--text-dark);
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001; 
+}
+
 .desktop-only {
   display: none;
+  align-items: center;
   @media(min-width: 768px) {
-    display: block;
+    display: flex;
   }
 }
 
@@ -58,9 +59,42 @@
   width: 100%;
   margin-top: 16px;
   text-align: center;
+  @media(min-width: 768px) { display: none; }
+}
+
+.lang-switcher {
+  display: flex;
+  gap: 4px;
+  background: rgba(0,0,0,0.05);
+  padding: 4px;
+  border-radius: 8px;
   
-  @media(min-width: 768px) {
-    display: none;
+  &.mobile-switcher {
+    display: none; /* Hide top bar switcher to avoid crowding, use menu instead */
+  }
+
+  &.in-menu {
+    justify-content: center;
+    margin-top: 12px;
+  }
+
+  button {
+    background: transparent;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text-light);
+    transition: all 0.2s;
+    font-family: var(--font-primary);
+    
+    &.active {
+      background: #fff;
+      color: var(--primary-color);
+      box-shadow: var(--shadow-sm);
+    }
   }
 }
 
@@ -131,11 +165,13 @@
       
       &:hover {
         color: var(--primary-color);
-        
-        &:after {
-          width: 100%;
-        }
+        &:after { width: 100%; }
       }
     }
   }
+}
+
+[dir="rtl"] {
+  .logo span { margin-right: 4px; }
+  .header-action .btn-primary { margin-left: 0 !important; margin-right: 16px; }
 }

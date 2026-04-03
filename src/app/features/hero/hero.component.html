@@ -1,16 +1,15 @@
 <section id="hero" class="hero">
   <div class="hero-bg">
     <div class="overlay"></div>
-    <!-- Local image -->
     <img src="images/destinations/hero-bg.jpg" alt="Moroccan Desert">
   </div>
   <div class="container hero-content">
-    <span class="subtitle animate-fade-in-up">Discover the Magic</span>
-    <h1 class="animate-fade-in-up" style="animation-delay: 0.2s">Journey Into The Heart Of <br><span>Moroccan Sands</span></h1>
-    <p class="animate-fade-in-up" style="animation-delay: 0.4s">Experience unforgettable nights under the stars, majestic golden dunes, and authentic nomad culture.</p>
+    <span class="subtitle animate-fade-in-up">{{ 'hero.subtitle' | translate }}</span>
+    <h1 class="animate-fade-in-up" style="animation-delay: 0.2s">{{ 'hero.title1' | translate }} <br><span>{{ 'hero.title2' | translate }}</span></h1>
+    <p class="animate-fade-in-up" style="animation-delay: 0.4s">{{ 'hero.desc' | translate }}</p>
     <div class="hero-actions animate-fade-in-up" style="animation-delay: 0.6s">
-      <a href="#destinations" class="btn-primary">Explore Destinations</a>
-      <a href="#contact" class="btn-secondary" style="border-color: #fff; color: #fff !important;">Contact Us</a>
+      <a href="#destinations" class="btn-primary">{{ 'hero.explore' | translate }}</a>
+      <a href="#contact" class="btn-secondary" style="border-color: #fff; color: #fff !important;">{{ 'hero.contact' | translate }}</a>
     </div>
   </div>
 </section>

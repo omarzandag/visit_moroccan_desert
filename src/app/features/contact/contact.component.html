@@ -1,54 +1,50 @@
 <section id="contact" class="section-padding contact">
   <div class="container container-sm">
     <div class="section-header text-center animate-fade-in-up">
-      <span class="subtitle">Book Your Visit</span>
-      <h2 class="section-title">Contact Us</h2>
-      <p>Fill out the form below and our team will get back to you to organize your unforgettable desert trip.</p>
+      <span class="subtitle">{{ 'contact.subtitle' | translate }}</span>
+      <h2 class="section-title">{{ 'contact.title' | translate }}</h2>
+      <p>{{ 'contact.desc' | translate }}</p>
     </div>
 
     <div class="contact-box glass animate-fade-in-up" style="animation-delay: 0.2s">
-      <!-- Web3Forms Integration -->
       <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-        <!-- Add Web3Forms Access Key here -->
         <input type="hidden" name="access_key" value="7fb84d54-e004-4511-be72-c8e4200c59bd">
-        <!-- Redirect after successful submission (Optional) -->
         <input type="hidden" name="redirect" value="https://web3forms.com/success">
         <input type="hidden" name="subject" value="New Moroccan Desert Trip Inquiry">
 
         <div class="form-group">
-          <label for="name">Full Name</label>
+          <label for="name">{{ 'contact.name' | translate }}</label>
           <input type="text" id="name" name="name" placeholder="John Doe" required>
         </div>
 
         <div class="form-groups-row">
           <div class="form-group">
-            <label for="email">Email Address</label>
+            <label for="email">{{ 'contact.email' | translate }}</label>
             <input type="email" id="email" name="email" placeholder="john@example.com" required>
           </div>
           <div class="form-group">
-            <label for="phone">Phone Number</label>
+            <label for="phone">{{ 'contact.phone' | translate }}</label>
             <input type="tel" id="phone" name="phone" placeholder="+212 600 000 000">
           </div>
         </div>
 
         <div class="form-group">
-          <label for="destination">Preferred Destination</label>
+          <label for="destination">{{ 'contact.dest' | translate }}</label>
           <select id="destination" name="destination" required>
-            <option value="" disabled selected>Select a destination</option>
+            <option value="" disabled selected>{{ 'contact.dest.select' | translate }}</option>
             <option value="Merzouga">Merzouga</option>
             <option value="Zagora">Zagora</option>
             <option value="Agafay">Agafay</option>
-            <option value="Other">Other / Custom Trip</option>
+            <option value="Other">{{ 'contact.dest.other' | translate }}</option>
           </select>
         </div>
 
         <div class="form-group">
-          <label for="message">Your Message / Requests</label>
-          <textarea id="message" name="message" rows="5"
-            placeholder="Tell us about your trip (number of people, dates, special needs...)" required></textarea>
+          <label for="message">{{ 'contact.msg' | translate }}</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
         </div>
 
-        <button type="submit" class="btn-primary" style="width: 100%;">Send Inquiry</button>
+        <button type="submit" class="btn-primary" style="width: 100%;">{{ 'contact.send' | translate }}</button>
       </form>
     </div>
   </div>

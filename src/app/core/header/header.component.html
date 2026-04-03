@@ -4,23 +4,43 @@
       <a href="#">Moroccan<span>Desert</span></a>
     </div>
     
-    <!-- Mobile Hamburger Toggle -->
-    <button class="mobile-toggle" (click)="toggleMenu()">
-      <svg *ngIf="!isMenuOpen" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-      <svg *ngIf="isMenuOpen" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-    </button>
+    <div class="mobile-actions">
+      <div class="lang-switcher mobile-switcher">
+        <button (click)="setLang('EN')" [class.active]="ts.currentLang() === 'EN'">EN</button>
+        <button (click)="setLang('FR')" [class.active]="ts.currentLang() === 'FR'">FR</button>
+        <button (click)="setLang('AR')" [class.active]="ts.currentLang() === 'AR'">AR</button>
+      </div>
+
+      <button class="mobile-toggle" (click)="toggleMenu()">
+        <svg *ngIf="!isMenuOpen" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        <svg *ngIf="isMenuOpen" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
     
     <nav class="nav-links" [class.open]="isMenuOpen">
       <ul>
-        <li><a href="#hero" (click)="toggleMenu()">Home</a></li>
-        <li><a href="#destinations" (click)="toggleMenu()">Destinations</a></li>
-        <li><a href="#contact" (click)="toggleMenu()">Contact</a></li>
-        <li class="mobile-only-btn"><a href="#destinations" class="btn-primary" style="width: 100%" (click)="toggleMenu()">Book a Visit</a></li>
+        <li><a href="#hero" (click)="toggleMenu()">{{ 'nav.home' | translate }}</a></li>
+        <li><a href="#destinations" (click)="toggleMenu()">{{ 'nav.destinations' | translate }}</a></li>
+        <li><a href="#contact" (click)="toggleMenu()">{{ 'nav.contact' | translate }}</a></li>
+        <li class="mobile-only-btn"><a href="#destinations" class="btn-primary" style="width: 100%" (click)="toggleMenu()">{{ 'nav.book' | translate }}</a></li>
+        
+        <li class="mobile-only-btn">
+          <div class="lang-switcher in-menu">
+            <button (click)="setLang('EN')" [class.active]="ts.currentLang() === 'EN'">EN</button>
+            <button (click)="setLang('FR')" [class.active]="ts.currentLang() === 'FR'">FR</button>
+            <button (click)="setLang('AR')" [class.active]="ts.currentLang() === 'AR'">AR</button>
+          </div>
+        </li>
       </ul>
     </nav>
     
     <div class="header-action desktop-only">
-      <a href="#destinations" class="btn-primary">Book a Visit</a>
+      <div class="lang-switcher">
+        <button (click)="setLang('EN')" [class.active]="ts.currentLang() === 'EN'">EN</button>
+        <button (click)="setLang('FR')" [class.active]="ts.currentLang() === 'FR'">FR</button>
+        <button (click)="setLang('AR')" [class.active]="ts.currentLang() === 'AR'">AR</button>
+      </div>
+      <a href="#destinations" class="btn-primary" style="margin-left: 16px;">{{ 'nav.book' | translate }}</a>
     </div>
   </div>
 </header>

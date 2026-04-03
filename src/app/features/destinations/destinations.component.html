@@ -1,9 +1,9 @@
 <section id="destinations" class="section-padding destinations">
   <div class="container">
     <div class="section-header text-center animate-fade-in-up">
-      <span class="subtitle">Our Packages</span>
-      <h2 class="section-title">Explore Moroccan Deserts</h2>
-      <p>Choose your perfect desert getaway. Scroll through the pictures to see the real experience!</p>
+      <span class="subtitle">{{ 'dest.subtitle' | translate }}</span>
+      <h2 class="section-title">{{ 'dest.title' | translate }}</h2>
+      <p>{{ 'dest.desc' | translate }}</p>
     </div>
 
     <div class="destinations-grid">
@@ -11,13 +11,12 @@
            class="destination-card glass animate-fade-in-up" 
            [style.animation-delay]="(i * 0.2) + 's'">
         
-        <!-- Image Carousel -->
         <div class="card-image-slider">
           <div class="slider-track">
-            <img *ngFor="let img of dest.images" [src]="img" [alt]="dest.name + ' scenery'">
+            <img *ngFor="let img of dest.images" [src]="img" [alt]="dest.name">
           </div>
-          <div class="scroll-hint">Scroll <i class="arrow-right">👉</i></div>
-          <div class="card-price">{{ dest.price }}<span> / person</span></div>
+          <div class="scroll-hint">{{ 'scroll.hint' | translate }}</div>
+          <div class="card-price">{{ dest.price }}<span>{{ 'dest.pricePerPerson' | translate }}</span></div>
         </div>
 
         <div class="card-content">
@@ -26,21 +25,16 @@
           </div>
           <h3>{{ dest.name }}</h3>
           
-          <!-- Basic Description -->
-          <p class="description-short">{{ dest.description }}</p>
+          <!-- Unified read more using line-clamp in CSS -->
+          <p class="description-text" [class.expanded]="dest.expanded">
+            {{ ('dest.' + dest.key + '.desc') | translate }}
+          </p>
           
-          <!-- Expanded View -->
-          <div class="description-full" [class.show]="dest.expanded">
-            <p>{{ dest.fullInfo }}</p>
-          </div>
-          
-          <!-- Read More Button -->
           <button class="btn-text" (click)="toggleExpand(i)">
-            {{ dest.expanded ? 'Read Less' : 'Read More' }}
+            {{ dest.expanded ? ('dest.readLess' | translate) : ('dest.readMore' | translate) }}
           </button>
 
-          <!-- Book CTA -->
-          <a href="#contact" class="btn-secondary" style="width: 100%; text-align: center; margin-top: 24px;">Book This Trip</a>
+          <a href="#contact" class="btn-secondary book-btn">{{ 'dest.book' | translate }}</a>
         </div>
       </div>
     </div>

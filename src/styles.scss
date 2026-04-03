@@ -153,3 +153,12 @@ ul {
 .animate-fade-in-up {
   animation: fadeInUp 0.8s ease forwards;
 }
+
+/* RTL Support natively via language switch */
+[dir="rtl"] {
+  font-family: 'Cairo', sans-serif;
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cairo', sans-serif;
+  }
+}
