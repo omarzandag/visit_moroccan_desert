@@ -1,27 +1,154 @@
-# VisitDesert
+<div align="center">
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+# 🏜️ Visit Moroccan Desert
 
-## Development server
+**An immersive travel web application to explore and book authentic Moroccan desert experiences.**
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+[![Angular](https://img.shields.io/badge/Angular-18-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![SCSS](https://img.shields.io/badge/SCSS-Styled-CC6699?style=for-the-badge&logo=sass&logoColor=white)](https://sass-lang.com)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
-## Code scaffolding
+</div>
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## ✨ Overview
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+**Visit Moroccan Desert** is a modern, multilingual single-page application (SPA) built with **Angular 18**. It showcases breathtaking Moroccan desert destinations — Merzouga, Zagora, and Agafay — allowing visitors to explore packages and submit trip inquiries directly through the site.
 
-## Running unit tests
+The application features a sleek **glassmorphism UI**, smooth **CSS animations**, and full **RTL (Right-to-Left) support** for Arabic.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+---
 
-## Running end-to-end tests
+## 🖼️ Features
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+| Feature | Description |
+|---|---|
+| 🌄 **Hero Section** | Full-screen background with animated headline and call-to-action buttons |
+| 🗺️ **Destinations** | Interactive cards for Merzouga, Zagora & Agafay with image sliders, pricing, and expandable descriptions |
+| 📬 **Contact Form** | Booking inquiry form powered by [Web3Forms](https://web3forms.com) |
+| 🌍 **Multilingual** | Full i18n support in **English**, **French**, and **Arabic** (with RTL layout) |
+| 🎨 **Glassmorphism UI** | Modern glass-effect cards and header with backdrop blur |
+| 📱 **Responsive Design** | Fully responsive layout with a mobile hamburger menu |
+| ⚡ **Animations** | Smooth `fade-in-up` entrance animations on all key sections |
 
-## Further help
+---
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 🏕️ Destinations
+
+| Destination | Duration | Price |
+|---|---|---|
+| 🐪 **Merzouga** — Erg Chebbi golden dunes & luxury desert camp | 2 Days / 1 Night | €150 / person |
+| 🌴 **Zagora** — Draa Valley oasis, ancient kasbahs & peaceful landscapes | 2 Days / 1 Night | €120 / person |
+| 🌅 **Agafay** — Rocky lunar desert near Marrakech, quad biking & sunset dinners | 1 Day Trip | €90 / person |
+
+---
+
+## 🌐 Multilingual Support
+
+The app supports three languages, switchable at any time from the navigation bar:
+
+- 🇬🇧 **English**
+- 🇫🇷 **French**
+- 🇸🇦 **Arabic** *(with automatic RTL layout)*
+
+All UI text — navigation, hero copy, destination descriptions, and form labels — is fully translated.
+
+---
+
+## 🏗️ Project Structure
+
+```
+src/
+├── app/
+│   ├── core/
+│   │   ├── header/          # Navigation bar with language switcher
+│   │   ├── footer/          # Site footer
+│   │   ├── pipes/           # Custom translate pipe
+│   │   └── services/
+│   │       └── translation.service.ts  # i18n service (EN / FR / AR)
+│   └── features/
+│       ├── hero/            # Hero banner section
+│       ├── destinations/    # Destination cards with image slider
+│       └── contact/         # Booking inquiry form
+├── styles.scss              # Global styles & design tokens
+└── index.html
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org) (v18 or later)
+- [Angular CLI](https://angular.dev/tools/cli) v18
+
+```bash
+npm install -g @angular/cli
+```
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/omarzandag/visit_moroccan_desert.git
+cd visit_moroccan_desert
+
+# Install dependencies
+npm install
+```
+
+### Running the Development Server
+
+```bash
+npm start
+# or
+ng serve
+```
+
+Navigate to **http://localhost:4200/**. The app reloads automatically on file changes.
+
+### Building for Production
+
+```bash
+ng build
+```
+
+Build artifacts are output to the `dist/` directory.
+
+### Running Unit Tests
+
+```bash
+ng test
+```
+
+Executes unit tests via [Karma](https://karma-runner.github.io).
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Version | Purpose |
+|---|---|---|
+| [Angular](https://angular.dev) | 18 | SPA framework |
+| [TypeScript](https://www.typescriptlang.org) | 5.5 | Type-safe JavaScript |
+| [RxJS](https://rxjs.dev) | 7.8 | Reactive programming |
+| [SCSS](https://sass-lang.com) | — | Styling & glassmorphism |
+| [Web3Forms](https://web3forms.com) | — | Contact form backend |
+| [Angular Signals](https://angular.dev/guide/signals) | — | Reactive state management |
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+<div align="center">
+
+Made with ❤️ for the Moroccan Desert 🏜️
+
+</div>
