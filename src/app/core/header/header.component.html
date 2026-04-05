@@ -22,7 +22,7 @@
         <li><a href="#hero" (click)="toggleMenu()">{{ 'nav.home' | translate }}</a></li>
         <li><a href="#destinations" (click)="toggleMenu()">{{ 'nav.destinations' | translate }}</a></li>
         <li><a href="#contact" (click)="toggleMenu()">{{ 'nav.contact' | translate }}</a></li>
-        <li class="mobile-only-btn"><a href="#destinations" class="btn-primary" style="width: 100%" (click)="toggleMenu()">{{ 'nav.book' | translate }}</a></li>
+        <li class="mobile-only-btn"><a href="#contact" class="btn-primary book-nav-btn" (click)="toggleMenu()">{{ 'nav.book' | translate }}</a></li>
         
         <li class="mobile-only-btn">
           <div class="lang-switcher in-menu">
@@ -40,7 +40,7 @@
         <button (click)="setLang('FR')" [class.active]="ts.currentLang() === 'FR'">FR</button>
         <button (click)="setLang('AR')" [class.active]="ts.currentLang() === 'AR'">AR</button>
       </div>
-      <a href="#destinations" class="btn-primary" style="margin-left: 16px;">{{ 'nav.book' | translate }}</a>
+      <a href="#contact" class="btn-primary book-nav-btn">{{ 'nav.book' | translate }}</a>
     </div>
   </div>
 </header>

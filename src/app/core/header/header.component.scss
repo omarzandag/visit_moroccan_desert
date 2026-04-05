@@ -171,7 +171,15 @@
   }
 }
 
+.book-nav-btn {
+  margin-left: 16px;
+  white-space: nowrap;
+}
+
 [dir="rtl"] {
   .logo span { margin-right: 4px; }
-  .header-action .btn-primary { margin-left: 0 !important; margin-right: 16px; }
+  .book-nav-btn {
+    margin-left: 0;
+    margin-right: 16px;
+  }
 }

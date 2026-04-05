@@ -7,34 +7,36 @@
     </div>
 
     <div class="destinations-grid">
-      <div *ngFor="let dest of destinations; let i = index" 
-           class="destination-card glass animate-fade-in-up" 
-           [style.animation-delay]="(i * 0.2) + 's'">
-        
+      <div *ngFor="let dest of destinations; let i = index"
+           class="destination-card animate-fade-in-up"
+           [style.animation-delay]="(i * 0.1) + 's'">
+
         <div class="card-image-slider">
           <div class="slider-track">
-            <img *ngFor="let img of dest.images" [src]="img" [alt]="dest.name">
+            <img *ngFor="let img of dest.images" [src]="img" [alt]="dest.name" loading="lazy">
           </div>
+          <div class="slider-overlay"></div>
           <div class="scroll-hint">{{ 'scroll.hint' | translate }}</div>
           <div class="card-price">{{ dest.price }}<span>{{ 'dest.pricePerPerson' | translate }}</span></div>
         </div>
 
         <div class="card-content">
           <div class="card-meta">
-            <span class="duration">⏱️ {{ dest.duration }}</span>
+            <span class="duration">⏱ {{ dest.duration }}</span>
           </div>
           <h3>{{ dest.name }}</h3>
-          
-          <!-- Unified read more using line-clamp in CSS -->
+
           <p class="description-text" [class.expanded]="dest.expanded">
             {{ ('dest.' + dest.key + '.desc') | translate }}
           </p>
-          
+
           <button class="btn-text" (click)="toggleExpand(i)">
             {{ dest.expanded ? ('dest.readLess' | translate) : ('dest.readMore' | translate) }}
           </button>
 
-          <a href="#contact" class="btn-secondary book-btn">{{ 'dest.book' | translate }}</a>
+          <div class="card-actions">
+            <a href="#contact" class="btn-secondary book-btn">{{ 'dest.book' | translate }}</a>
+          </div>
         </div>
       </div>
     </div>
